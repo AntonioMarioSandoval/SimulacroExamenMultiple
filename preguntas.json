@@ -1168,19 +1168,6 @@
             "correct": 1
         },
         {
-            "id": 20,
-            "subject": "Seguridad y Calidad",
-            "partial": "Parcial 1",
-            "question": "¿A qué ataque del OWASP Top Ten se refiere la siguiente definición: \"El atacante puede ejecutar secuencias de comandos en el navegador de la víctima…\"?",
-            "options": [
-                "Referencia directa insegura a objetos",
-                "Ausencia de control de Acceso a Funciones",
-                "Falsificación de peticiones en sitios cruzados (CSRF)",
-                "Secuencia de Comandos en Sitios Cruzados (XSS)"
-            ],
-            "correct": 3
-        },
-        {
             "id": 21,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
