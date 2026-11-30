@@ -972,7 +972,7 @@
             "correct": 3
         },
         {
-            "id": 6,
+            "id": 4,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Qué se entiende por tampering?",
@@ -985,7 +985,7 @@
             "correct": 1
         },
         {
-            "id": 7,
+            "id": 5,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Cuál de los siguientes factores no es evaluado por la OWASP para determinar los riesgos incluidos en el proyecto Top Ten?",
@@ -998,7 +998,7 @@
             "correct": 3
         },
         {
-            "id": 8,
+            "id": 6,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Qué es un bugtraq?",
@@ -1011,7 +1011,7 @@
             "correct": 1
         },
         {
-            "id": 9,
+            "id": 7,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Cómo se denomina a la zona ubicada entre la red interna y la externa donde habitualmente se ubican a los servidores de la empresa (Web, DB, FTP, Etc.)?",
@@ -1024,7 +1024,7 @@
             "correct": 0
         },
         {
-            "id": 11,
+            "id": 8,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Cuál es la principal función de un comprobador de integridad?",
@@ -1037,7 +1037,7 @@
             "correct": 0
         },
         {
-            "id": 12,
+            "id": 9,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿A qué tipo de equipo se está refiriendo la siguiente definición? \"Analiza el tráfico de la red para tratar de detectar patrones sospechosos que indiquen ataques o intenciones de ataques contra algún recurso. Una vez identificados, puede tomar ciertas medidas contra ese tipo de tráfico, como generar alertas o inclusive bloquear o descartar el tráfico que viene de ese origen.\"",
@@ -1050,7 +1050,7 @@
             "correct": 2
         },
         {
-            "id": 13,
+            "id": 10,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Cuál de los siguientes elementos corresponde a una modalidad de acceso a la información en seguridad lógica?",
@@ -1064,7 +1064,7 @@
             "correct": 4
         },
         {
-            "id": 14,
+            "id": 11,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Cuál de las siguientes opciones corresponde al modelo de funcionamiento general de un IDS?",
@@ -1077,7 +1077,7 @@
             "correct": 1
         },
         {
-            "id": 15,
+            "id": 12,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿A qué tipo de equipo se está refiriendo la siguiente definición? \"Divide la LAN en varios segmentos limitando el tráfico a uno o más segmentos en vez de permitir la difusión de los paquetes por todos los puertos\"",
@@ -1090,7 +1090,7 @@
             "correct": 0
         },
         {
-            "id": 16,
+            "id": 13,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Cuál de los siguientes elementos no compone la lista de técnicas de OWASP Top Ten Proactive Controls?",
@@ -1103,7 +1103,7 @@
             "correct": 2
         },
         {
-            "id": 17,
+            "id": 14,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "Indique el tipo de ataque correspondiente a la siguiente definición: \"[…] ocurren cada vez que una aplicación toma datos no confiables y los envía al navegador web sin una validación y codificación apropiada.\"",
@@ -1116,7 +1116,7 @@
             "correct": 3
         },
         {
-            "id": 18,
+            "id": 15,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "Indique el tipo de ataque correspondiente a la siguiente definición: \"Ocurre cuando datos no confiables son enviados a un intérprete como parte de un comando o consulta. Los datos hostiles del atacante pueden engañar al intérprete en ejecutar comandos no intencionados o acceder a datos no autorizados.\"",
@@ -1129,7 +1129,7 @@
             "correct": 1
         },
         {
-            "id": 19,
+            "id": 16,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Cuál de los siguientes tipos no corresponde a la lista OWASP de los ataques más frecuentes?",
@@ -1142,7 +1142,7 @@
             "correct": 1
         },
         {
-            "id": 21,
+            "id": 17,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Cuál de las siguientes características no están asociadas a los firewalls?",
@@ -1155,7 +1155,7 @@
             "correct": 3
         },
         {
-            "id": 22,
+            "id": 18,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Cuál de los siguientes elementos NO está catalogado como una Acción Hostil en Seguridad Física?",
@@ -1168,7 +1168,7 @@
             "correct": 2
         },
         {
-            "id": 23,
+            "id": 19,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Cuál de los siguientes elementos NO forma parte de la pirámide ID?",
@@ -1181,7 +1181,7 @@
             "correct": 1
         },
         {
-            "id": 24,
+            "id": 20,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Cuál de los siguientes elementos NO se encuentra dentro de los Controles de Acceso Interno de la seguridad lógica?",
@@ -1194,7 +1194,7 @@
             "correct": 0
         },
         {
-            "id": 25,
+            "id": 21,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "Seleccione la opción según la definición de amenaza: \"Entendemos por amenaza aquella situación de daño cuyo…\"",
@@ -1207,7 +1207,7 @@
             "correct": 0
         },
         {
-            "id": 26,
+            "id": 22,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Cuál de los siguientes puntos no es un atributo del protocolo TCP?",
@@ -1220,7 +1220,7 @@
             "correct": 0
         },
         {
-            "id": 27,
+            "id": 23,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Cuál de los siguientes elementos se utiliza con el fin de capturar tramas de red?",
@@ -1233,7 +1233,7 @@
             "correct": 0
         },
         {
-            "id": 28,
+            "id": 24,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿En qué zona ubica al ataque de inyección?",
@@ -1246,7 +1246,7 @@
             "correct": 0
         },
         {
-            "id": 29,
+            "id": 25,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Cuál de los siguientes elementos no forma parte del OWASP Top-Ten?",
@@ -1259,7 +1259,7 @@
             "correct": 3
         },
         {
-            "id": 30,
+            "id": 26,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "Indique a qué término se asocia la siguiente definición: \"[…] es la propiedad que busca mantener los datos libres de modificaciones no autorizadas.\"",
@@ -1272,7 +1272,7 @@
             "correct": 0
         },
         {
-            "id": 31,
+            "id": 27,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿En qué zona ubica al ataque de exposición de datos sensibles?",
@@ -1285,7 +1285,7 @@
             "correct": 0
         },
         {
-            "id": 32,
+            "id": 28,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿A qué se denomina \"Learning mode\" en el contexto de la implementación de un WAF?",
@@ -1298,7 +1298,7 @@
             "correct": 0
         },
         {
-            "id": 33,
+            "id": 29,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "SYN Flood corresponde a una técnica utilizada para realizar un ataque de…",
@@ -1311,7 +1311,7 @@
             "correct": 1
         },
         {
-            "id": 34,
+            "id": 30,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Cuál de las siguientes tecnologías no puede ser utilizada en un ataque de inyección?",
@@ -1324,7 +1324,7 @@
             "correct": 3
         },
         {
-            "id": 35,
+            "id": 31,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Cual de estas afirmaciones es verdadera en relación a los firewalls?",
@@ -1337,7 +1337,7 @@
             "correct": 3
         },
         {
-            "id": 36,
+            "id": 32,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Qué protocolo soporta la implementación de VPNs?",
@@ -1350,7 +1350,7 @@
             "correct": 0
         },
         {
-            "id": 37,
+            "id": 33,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "Seleccione el tipo de ataque correspondiente a la siguiente definición: \"Es un ataque a un sistema de computadoras o red que causa que un servicio o recurso sea inaccesible a los usuarios legítimos.\"",
@@ -1363,7 +1363,7 @@
             "correct": 3
         },
         {
-            "id": 38,
+            "id": 34,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Cuál de estos elementos corresponde a la siguiente definición: \"Se trata de un dispositivo que analiza el tráfico web (entre el servidor web y la WAN), los datos recibidos por parte del usuario y protege de diferentes ataques\"?",
@@ -1376,7 +1376,7 @@
             "correct": 1
         },
         {
-            "id": 39,
+            "id": 35,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Qué significa 'Daño' según la definición?",
@@ -1389,7 +1389,7 @@
             "correct": 0
         },
         {
-            "id": 40,
+            "id": 36,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "La seguridad de la información comprende:",
@@ -1402,7 +1402,7 @@
             "correct": 2
         },
         {
-            "id": 41,
+            "id": 37,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Qué es un firewall?",
@@ -1414,7 +1414,7 @@
             "correct": 2
         },
         {
-            "id": 42,
+            "id": 38,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Cuál es el conjunto de estándares que permite asignar a las vulnerabilidades una valoración numérica entre 0.0 y 10.0?",
@@ -1427,7 +1427,7 @@
             "correct": 2
         },
         {
-            "id": 43,
+            "id": 39,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Qué tipo de ataque implica capturar la sesión activa de un usuario para acceder sin permiso?",
@@ -1440,7 +1440,7 @@
             "correct": 2
         },
         {
-            "id": 44,
+            "id": 40,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Cuál de los siguientes ataques modifica configuraciones del navegador para redirigir a sitios maliciosos?",
@@ -1453,7 +1453,7 @@
             "correct": 3
         },
         {
-            "id": 45,
+            "id": 41,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Qué hace un rootkit?",
@@ -1466,7 +1466,7 @@
             "correct": 2
         },
         {
-            "id": 46,
+            "id": 42,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Qué característica principal tiene un backdoor?",
@@ -1479,7 +1479,7 @@
             "correct": 3
         },
         {
-            "id": 47,
+            "id": 43,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Cuál de estos malware se usa para registrar pulsaciones del teclado?",
@@ -1492,7 +1492,7 @@
             "correct": 2
         },
         {
-            "id": 48,
+            "id": 44,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Qué tipo de amenaza cifra los archivos de la víctima y exige un pago para liberarlos?",
@@ -1505,7 +1505,7 @@
             "correct": 2
         },
         {
-            "id": 49,
+            "id": 45,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Qué hace un stealer?",
@@ -1518,7 +1518,7 @@
             "correct": 2
         },
         {
-            "id": 50,
+            "id": 46,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Cuál de estos ataques se clasifica como “hijacking”?",
@@ -1531,7 +1531,7 @@
             "correct": 3
         },
         {
-            "id": 51,
+            "id": 47,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Cuál es el objetivo del ataque de Backdoors?",
@@ -1544,7 +1544,7 @@
             "correct": 2
         },
         {
-            "id": 52,
+            "id": 48,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿A qué término está asociada la siguiente definición: “Cuando se recibe un mensaje no solo es necesario poder identificar de forma unívoca al remitente, sino que este asuma todas las responsabilidades derivadas de la información que haya podido enviar”?",
@@ -1557,7 +1557,7 @@
             "correct": 0
         },
         {
-            "id": 54,
+            "id": 49,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "Indique a qué corresponde la siguiente definición: \"se define como una función o método para generar un valor que represente de manera casi unívoca a un dato\"",
@@ -1570,7 +1570,7 @@
             "correct": 0
         },
         {
-            "id": 56,
+            "id": 50,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "La seguridad informática se encarga de:",
@@ -1583,7 +1583,7 @@
             "correct": 1
         },
         {
-            "id": 57,
+            "id": 51,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "Dada la siguiente definición en el código de la aplicación: String query = “ SELECT * FROM ítems WHERE itemname = ‘ “ + itemName + “ ´ ”; Indique cuál de las opciones puede generar un ataque de inyección exitoso:",
@@ -1595,7 +1595,7 @@
             "correct": 2
         },
         {
-            "id": 58,
+            "id": 52,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Cuál de los siguientes elementos no corresponde a la lista de CWE?",
@@ -1608,7 +1608,7 @@
             "correct": 0
         },
         {
-            "id": 59,
+            "id": 53,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Cuál de los siguientes puntos corresponde a la seguridad física en dispositivos móviles?",
@@ -1621,7 +1621,7 @@
             "correct": 1
         },
         {
-            "id": 60,
+            "id": 54,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Cuál de las siguientes opciones NO es una buena práctica para evitar vulnerabilidades de XSS?",
@@ -1634,7 +1634,7 @@
             "correct": 1
         },
         {
-            "id": 61,
+            "id": 55,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "Al hablar de daño...",
@@ -1647,7 +1647,7 @@
             "correct": 1
         },
         {
-            "id": 62,
+            "id": 56,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "Indique el tipo de ataque correspondiente a la siguiente definición: “[…] obliga al navegador de una víctima autenticada a enviar una petición HTTP falsificada incluyendo la sesión del usuario y cualquier otra información de modificaciones incluida automáticamente a una aplicación web vulnerable”",
@@ -1660,7 +1660,7 @@
             "correct": 1
         },
         {
-            "id": 63,
+            "id": 57,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿Para qué tipo de ataque se podría utilizar la siguiente instrucción?: “document.body.innnerHTML(“atacado(*)”);”",
@@ -1673,7 +1673,7 @@
             "correct": 1
         },
         {
-            "id": 64,
+            "id": 58,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "¿A qué elemento corresponde la definición \"Es una lista de tipos de debilidades de software y hardware\"?",
@@ -1686,7 +1686,7 @@
             "correct": 0
         },
         {
-            "id": 65,
+            "id": 59,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
             "question": "La seguridad de la información se encarga de:",
