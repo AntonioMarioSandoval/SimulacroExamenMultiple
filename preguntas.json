@@ -972,19 +972,6 @@
             "correct": 3
         },
         {
-            "id": 4,
-            "subject": "Seguridad y Calidad",
-            "partial": "Parcial 1",
-            "question": "¿Cuál de estas afirmaciones es verdadera en relación a los Firewalls?",
-            "options": [
-                "No protege de accesos no autorizados",
-                "No protege de ataques internos",
-                "No protege de todos los ataques dañinos",
-                "Todas las anteriores"
-            ],
-            "correct": 3
-        },
-        {
             "id": 6,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
@@ -1033,19 +1020,6 @@
                 "B2B",
                 "Router",
                 "LBA"
-            ],
-            "correct": 0
-        },
-        {
-            "id": 10,
-            "subject": "Seguridad y Calidad",
-            "partial": "Parcial 1",
-            "question": "¿Qué es un firewall?",
-            "options": [
-                "Un dispositivo que permite bloquear o filtrar el acceso entre dos redes; usualmente privada y otra externa",
-                "Un dispositivo de antivirus de red",
-                "Una librería de software que permite asegurar una aplicación web",
-                "Un dispositivo que permite la autenticación en aplicaciones."
             ],
             "correct": 0
         },
@@ -1583,19 +1557,6 @@
             "correct": 0
         },
         {
-            "id": 53,
-            "subject": "Seguridad y Calidad",
-            "partial": "Parcial 1",
-            "question": "La seguridad de la información se encarga de:",
-            "options": [
-                "Analizar los riesgos y amenazas a la información.",
-                "Desarrollar políticas y procedimientos de seguridad de la información.",
-                "Implementar tecnologías de protección de la información, como antivirus, firewalls, etc.",
-                "Asegurar la confidencialidad, integridad y disponibilidad de la información."
-            ],
-            "correct": 3
-        },
-        {
             "id": 54,
             "subject": "Seguridad y Calidad",
             "partial": "Parcial 1",
@@ -1605,19 +1566,6 @@
                 "Función de descifrado de datos",
                 "Función de encriptación de datos",
                 "Función de firma digital"
-            ],
-            "correct": 0
-        },
-        {
-            "id": 55,
-            "subject": "Seguridad y Calidad",
-            "partial": "Parcial 1",
-            "question": "¿Para qué tipo de ataque se podría utilizar la siguiente instrucción?: “document.body.innnerHTML(“atacado(*)”);”",
-            "options": [
-                "XSS (Site defacement)",
-                "JS injection",
-                "CSRF",
-                "Injection"
             ],
             "correct": 0
         },
